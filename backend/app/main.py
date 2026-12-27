@@ -417,6 +417,9 @@ async def get_metrics():
 
 app.include_router(switch_router)
 
+from backend.app.api.ledger_routes import router as ledger_router  # noqa: E402
+app.include_router(ledger_router)
+
 
 # ── Root endpoint ─────────────────────────────────────────────────────────────
 @app.get("/", tags=["monitor"])

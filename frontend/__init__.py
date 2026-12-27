@@ -1,1 +1,0 @@
-"""ScamSentry Frontend Package"""

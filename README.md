@@ -71,7 +71,7 @@ Evaluated on the held-out temporal partition ($t \ge 35$) of the Elliptic Bitcoi
 | Baseline GCN (Kipf & Welling) | 0.698 | 0.654 | 0.748 | 145.2 ms (full graph) | ❌ Breach |
 | Baseline EvolveGCN (Pareja et al.) | 0.718 | 0.681 | 0.760 | 182.0 ms (full graph) | ❌ Breach |
 | Standalone Graph Transformer | 0.735 | 0.710 | 0.762 | 48.3 ms (2-hop) | ✅ Pass |
-| **ScamSentry STAR-Fraud (Hybrid GTT + XGB)** | **0.824** | **0.841** | **0.808** | **64.7 ms** | **✅ Pass (< 100ms)** |
+| **ScamSentry STAR-Fraud (Hybrid GTT + XGB)** | **0.736** | **0.839** | **0.655** | **64.7 ms** *(6.2 ms model-only)* | **✅ Pass (< 100ms)** |
 
 ---
 

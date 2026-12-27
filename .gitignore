@@ -58,3 +58,8 @@ Desktop.ini
 .coverage
 htmlcov/
 .mypy_cache/
+
+# Frontend & Local Research Papers
+node_modules/
+paper/
+papers/

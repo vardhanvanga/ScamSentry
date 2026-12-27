@@ -1,0 +1,11 @@
+{
+  "gnn_cfg": {
+    "in_features": 165,
+    "hidden_dim": 64,
+    "embed_dim": 32,
+    "heads": 4,
+    "dropout": 0.2
+  },
+  "hybrid_threshold": 0.7163561582565308,
+  "train_end_timestep": 34
+}
