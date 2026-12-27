@@ -100,7 +100,7 @@ def run_latency_benchmark(num_samples: int = 100, num_warmup: int = 5) -> Dict[s
     logger.info("              PAYMENT SWITCH REAL-TIME SLA BENCHMARK REPORT                     ")
     logger.info("================================================================================")
     logger.info(f"Total Transactions Evaluated:       {num_samples}")
-    logger.info(f"Target Switch SLA Limit:            < 100.00 ms")
+    logger.info("Target Switch SLA Limit:            < 100.00 ms")
     logger.info(f"SLA Compliance Pass Rate:           {sla_pass_rate:.1f}% ({compliant_count}/{num_samples})")
     logger.info("-" * 80)
     logger.info("LATENCY PERCENTILE BREAKDOWN:")

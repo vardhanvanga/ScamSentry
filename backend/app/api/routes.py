@@ -1,8 +1,7 @@
 import logging
-from pathlib import Path
 from typing import Optional, Dict, Any, List
 import numpy as np
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter
 from pydantic import BaseModel, Field
 
 from backend.app.core.config import settings

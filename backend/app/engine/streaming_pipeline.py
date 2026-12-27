@@ -1,7 +1,7 @@
 import time
 import logging
 from pathlib import Path
-from typing import Optional, List, Union
+from typing import Optional, List
 
 import numpy as np
 import torch

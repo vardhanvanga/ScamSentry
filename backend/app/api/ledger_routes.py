@@ -87,11 +87,14 @@ def create_account(payload: AccountCreate):
     preset = "Normal Grocery / Merchant Payment"
     node = 168901
     if "Layering" in payload.type:
-        preset = "Multi-Hop Mule Layering"; node = 136285
+        preset = "Multi-Hop Mule Layering"
+        node = 136285
     elif "089" in payload.type:
-        preset = "Circular Wash Smurfing"; node = 136439
+        preset = "Circular Wash Smurfing"
+        node = 136439
     elif "Fan-In" in payload.type:
-        preset = "Rapid Fan-Out Aggregation"; node = 136279
+        preset = "Rapid Fan-Out Aggregation"
+        node = 136279
 
     entry = {
         "id": f"ACC_{random.randint(200,999)}",

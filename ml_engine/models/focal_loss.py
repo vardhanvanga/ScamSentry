@@ -1,7 +1,7 @@
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
-from typing import Optional, Union
+from typing import Optional
 
 
 class FocalLoss(nn.Module):

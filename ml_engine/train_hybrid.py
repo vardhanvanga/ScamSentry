@@ -1,10 +1,8 @@
-import os
 import sys
 import json
 import time
 import logging
 from pathlib import Path
-from typing import Dict, Any
 
 import numpy as np
 import xgboost as xgb
@@ -143,7 +141,7 @@ def train_and_evaluate_hybrid():
     logger.info(f"Area Under Precision-Recall Curve (PR-AUC):   {pr_auc:.4f}")
     logger.info(f"Brier Calibration Loss:                       {brier_score:.4f}")
     logger.info("-" * 60)
-    logger.info(f"--- At Default Threshold (0.50) ---")
+    logger.info("--- At Default Threshold (0.50) ---")
     logger.info(f"  Confusion Matrix: TN={cm_default[0, 0]}, FP={cm_default[0, 1]}, FN={cm_default[1, 0]}, TP={cm_default[1, 1]}")
     logger.info(f"  Illicit Precision: {report_default['Illicit']['precision']:.4f}")
     logger.info(f"  Illicit Recall:    {report_default['Illicit']['recall']:.4f}")

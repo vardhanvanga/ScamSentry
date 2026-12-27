@@ -1,7 +1,6 @@
 import unittest
 import sys
 import torch
-import torch.nn.functional as F
 from pathlib import Path
 
 # Add project root to sys.path
